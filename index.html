@@ -1,396 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <meta name="google-site-verification" content="mFeuqm78yyrLhNJdZ3BaXPoTycO6r8nLI10C_anqWEM" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Herban Omnivore | Immersive Food & Music -- by Phoebe Wu </title>
-    <meta name="description" content="Interactive and Multi-Sensory Dining; Savoring the Score (Recital x Tasting Menu); Plant-Foward & Seasonal Cuisine with Taiwanese Influences">
-    <meta name="keywords" content="Phoebe Wu, Savoring the Score, pop up restaurants, pop up restaurants in Berkeley, Berkeley pop up restaurants, affordable tasting menus, affordable fine dining, affordable tasting menu in Berkeley, affordable fine dining in Berkeley, interactive restaurant, sustainable fine dining, private chef catering, private chef in Berkeley, catering Berkeley, college student chef, fine dining for college students, immersive dining, music and food, food and music, multisensory dining, synesthesia">
-<meta name="author" content="Herban Omnivore">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Herban Omnivore">
-<meta property="og:description" content="Immersive culinary and musical events exploring fine dining rooted in sustainability, community, and sensory storytelling">
-<meta property="og:image" content="coveramusebouche.jpeg"> <!-- Replace with real image path -->
-<meta property="og:url" content="https://herbanomnivore.com">
-<meta name="twitter:card" content="coveramusebouche.jpeg">
-    <link rel="stylesheet" href="styles.css">
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Herban Omnivore",
-  "url": "https://herbanomnivore.com",
-  "logo": "IMG_3643.jpeg"
-}
-</script>
-
-    </head>
-    <!-- Include in head -->
-<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <!-- Google Font: Poppins -->
-    <link rel="stylesheet" href="styles.css?v=3">
-
-
-    <!-- Swiper CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Herban Omnivore | Immersive Food &amp; Music by Phoebe Wu</title>
+<meta name="description" content="Immersive, multi-sensory dining and music events in Berkeley: plant-forward, seasonal cuisine with Taiwanese influences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+:root{--bg:#fbfcfa;--surface:#f0f4ef;--ink:#0f2419;--muted:#4f6657;--accent:#1f5a3b;--line:#cdd9cf;--deep:#0b1f15;--deep2:#173a28;--mist:#e8f0e9;
+box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08170f;--surface:#0e2418;--ink:#f1f6f1;--muted:#9fb5a6;--accent:#9fd1ae;--line:#23402f}}
+:root[data-theme="dark"]{--bg:#08170f;--surface:#0e2418;--ink:#f1f6f1;--muted:#9fb5a6;--accent:#9fd1ae;--line:#23402f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 20px/1.65 "Cormorant Garamond",Georgia,serif;padding-top:env(safe-area-inset-top,0px)}
+a{color:var(--accent)}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1000px;margin:auto;padding:16px 24px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
+.logo{font-size:1.35rem;font-style:italic;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+nav a{color:var(--muted);text-decoration:none;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;padding:3px 0;border-bottom:1px solid transparent}
+nav a.on,nav a:hover{color:var(--accent);border-color:var(--accent)}
+.view{display:none}.view.on{display:block;animation:in .6s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.wrap{max-width:1000px;margin:auto;padding:0 24px}
+.hero{background:radial-gradient(ellipse at 70% 20%,#2d6a48 0,transparent 55%),radial-gradient(ellipse at 15% 90%,#1b4a33 0,transparent 50%),var(--deep);color:#f1f6f1;text-align:center;padding:110px 24px 120px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(255,255,255,.12);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.hero::after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.08);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.hero>*{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.8rem,9vw,5.6rem);line-height:1;font-weight:400;font-style:italic;margin:14px 0 18px;letter-spacing:.01em}
+.hero p{max-width:46ch;margin:0 auto 30px;color:#c4d8ca;font-size:1.15rem}
+.eyebrow{font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--accent);margin:0}
+.hero .eyebrow{color:#a9d6b7}
+.btn{display:inline-block;padding:12px 28px;border:1px solid currentColor;color:var(--accent);text-decoration:none;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;margin:6px 6px;transition:.25s;background:none;font-family:inherit;cursor:pointer}
+.btn:hover{background:var(--accent);color:var(--bg)}
+.btn.solid{background:#f1f6f1;color:var(--deep);border-color:#f1f6f1}
+.btn.solid:hover{background:transparent;color:#f1f6f1}
+.pagehead{text-align:center;padding:80px 24px 30px}
+.pagehead h1{font-size:clamp(2.4rem,7vw,4rem);font-weight:400;font-style:italic;margin:10px 0 8px;line-height:1.1}
+.pagehead p{color:var(--muted);max-width:52ch;margin:0 auto}
+h2{font-size:2rem;font-weight:400;font-style:italic;margin:0 0 10px}
+h3{font-size:1.5rem;font-weight:500;margin:4px 0 8px}
+p{margin:0 0 1em}
+.sec{padding:70px 0}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);border:0;margin:0}
+.narrow{max-width:62ch}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.cols{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.col{border-top:1px solid var(--line);padding-top:18px}
+.col p{color:var(--muted)}
+.card{border:1px solid var(--line);background:var(--surface);padding:30px 32px;margin:0 0 22px}
+.card p{color:var(--muted)}
+.card .eyebrow{margin-bottom:4px}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 24px 22px;margin:0 -24px;scrollbar-width:thin}
+.tile{flex:0 0 min(78%,300px);height:360px;scroll-snap-align:center;position:relative;display:flex;align-items:flex-end;padding:18px;color:#f1f6f1;font-style:italic;font-size:1.05rem;line-height:1.3;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(5,18,11,.85)),var(--g)}
+.tile:nth-child(1){--g:radial-gradient(circle at 30% 30%,#3f8a5c,#0f2d1d)}
+.tile:nth-child(2){--g:radial-gradient(circle at 70% 25%,#6fa686,#12301f)}
+.tile:nth-child(3){--g:radial-gradient(circle at 40% 70%,#2d6a48,#091a11)}
+.tile:nth-child(4){--g:radial-gradient(circle at 60% 40%,#87b79a,#183d2a)}
+.tile:nth-child(5){--g:radial-gradient(circle at 25% 60%,#3b7a55,#0b2217)}
+.tile:nth-child(6){--g:radial-gradient(circle at 75% 70%,#5e9a76,#10291b)}
+.hint{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+.video{aspect-ratio:16/9;background:radial-gradient(circle at 50% 50%,#1f5a3b,#08170f);display:flex;align-items:center;justify-content:center;position:relative;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.signup{background:var(--deep);color:#f1f6f1;text-align:center;padding:80px 24px}
+.signup p{color:#c4d8ca;max-width:46ch;margin:0 auto 26px}
+.signup form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:520px;margin:auto}
+.signup input{flex:1 1 240px;background:transparent;border:0;border-bottom:1px solid #6e8f7a;color:#f1f6f1;font:inherit;padding:10px 4px;outline:0}
+.signup input:focus{border-color:#a9d6b7}
+.signup input::placeholder{color:#7f9b88}
+.signup .btn{color:#a9d6b7;margin:0}
+.signup .btn:hover{background:#a9d6b7;color:var(--deep)}
+#msg{min-height:1.5em;margin-top:14px;font-style:italic;color:#a9d6b7}
+footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12em;padding:36px 24px}
+</style>
 </head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home">Herban Omnivore</a>
+<nav id="nav"><a href="#home">Home</a><a href="#savoring">Savoring the Score</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#about">Phoebe</a><a href="#contact">Book</a></nav>
+</div></header>
 
-<body> 
-
-
-    <header>
-        <h2> Immersive Food & Music </h2>
-        <p>by Phoebe Wu</p>
-    </header>
-
-<nav class="navbar">
-  <div class="nav-container">
-    <a href="#" class="logo">Herban Omnivore</a>
-    <button class="hamburger" id="hamburger">☰</button>
-    <ul class="nav-menu" id="nav-menu">
-      <li><a href="#savoring">Savoring the Score</a></li>
-      <li><a href="#events">Event Gallery</a></li>
-        <li><a href="#meet">Meet the Creator</a></li>
-      <li><a href="#inquiries">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-<main>
-<!-- About Section -->
-        <section id="about" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-                 <div class="photo-container">
-                     <img src="smuse.png" alt="amuseee">
-               <img src="scallop.png"alt = "scallop">
-                 </div>
-                <p>Herban Omnivore is my love letter to all the senses. Together, we explore how traditional art forms, like fine dining and classical music, can be reimagined as community-driven and multi-sensory experiences that foster dialogue and personal introspection. As a classical musician, I am particularly inspired by a new generation that seeks meaning beyond performance and prestige, embracing creativity, curiosity, and connection.</p>         
-               <section class="featured-experience">
-  <div class="text-overlay">
-    <h2>🎵 Featured Experience: Savoring the Score</h2>
-    <p>
-      Music x Food. This event series pairs a live recital with a seasonal tasting menu, guiding you through rhythm, stories, memory, and taste.
-    </p>
-    <a href="#savoring" class="botanical-button">View Experience</a>
-  <a href="https://www.eventbrite.com/e/savoring-the-score-music-meets-food-through-sensory-storytelling-tickets-1972161735841?aff=oddtdtcreator" target="_blank" class="eventbrite-button">
-  Get Tickets → 
-</a></div>
-</section>
-    
-            <section id="philosophy" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-    <h2>✨ Philosophy</h2>
-                    
- <p> Globally inspired yet rooted in my Taiwanese heritage, Herban Omnivore spotlights seasonal, local produce through a plant-forward approach. Zero-waste cooking and sustainability are at the heart of our culinary philosophy, reflecting our commitment and small effort to fostering a more responsible and resilient food system. Through thoughtful sourcing, creative use of ingredients, and mindful consumption, we strive to do our part in shaping a food culture that is as conscious of its environmental impact as it is passionate about flavor. </p>
-<div class="photo-container">
-                    <img src="sesamepanacotta.PNG" alt = "sesame pana cotta with saffron caramel" loading="lazy"
-  decoding="async">
-                    <img src="seasonalamusebouche.PNG"alt = "seasonal plant-based amuse bouche" loading="lazy"
-  decoding="async">
-                </div>
-                    
-                   <p>
-    Every event is also paired with a zine I design myself—sharing the intentions and rationale behind each creation, stories and memories that shaped the dishes, and sometimes stylistic writing or drawings. For pure food events, these zines offer space for deeper reflection and often spark conversations around our food system and the role of artists in shaping cultural, ecological, and emotional sustainability. For food & art immersive events, these zines encourage a moment of pause—a gentle invitation to observe, reflect, and attune to our senses. They serve as quiet companions to the experience, advocating for slow thinking in a world of rapid distractions. Through them, we reclaim space for introspection, acknowledge how perception shapes identity and place, and resist the flattening effects of anti-intellectualism by celebrating emotional depth, curioisty, and embodied knowledge.
-             <p>
-        
-
-        </section>
-        <div class="reel-container">
-  <!-- Instagram Reel Embed -->
-  <blockquote 
-    class="instagram-media" 
-    data-instgrm-permalink="https://www.instagram.com/p/DGO453dyY8c/" 
-    data-instgrm-version="14" 
-    style="max-width: 100%; min-width: 300px;">
-  </blockquote>
-
-  <!-- Caption + Image -->
-  <div class="reel-caption">
-   <h3>2024 Highlights</h3>
-      <p>
-      This reel offers a glimpse into the dishes and tasting menu experiences I curated in 2024! Whether it was an interactive, memory-driven tasting experience built around themes of identity and transition, or a reimagination of traditional Taiwanese street food through a plant-based lens, we invite you join us on the journey of sustainable, sensory dining.
-    </p>
-    <img src="scallooop crudo.png" alt="Experience Preview" class="reel-side-image" loading="lazy"
-  decoding="async">
-  </div>
+<section class="view" id="home">
+<div class="hero">
+<p class="eyebrow">Food &amp; music · Berkeley</p>
+<h1>Taste the score.</h1>
+<p>Immersive, plant-forward dining with Taiwanese roots, set to live classical music. An evening for every sense.</p>
+<a class="btn solid" href="https://www.eventbrite.com/e/savoring-the-score-music-meets-food-through-sensory-storytelling-tickets-1972161735841?aff=oddtdtcreator">Get tickets</a><a class="btn" style="color:#f1f6f1" href="#savoring">The experience</a>
 </div>
-
-
-
-<!-- Instagram embed script -->
-<script async src="//www.instagram.com/embed.js"></script>
-
-       
-             <section id="savoring" data-aos="fade-right" data-aos-delay="200" data-aos-duration="1000">
-             </div>
-            <div class="menu-item">
-                <h2>Savoring the Score - December 12th 2025</h2>
-                <h4><i>Classical Recital Meets Tasting Menu: An Immersive, Multisensory, and Interactive Evening of Music, Food, and Story.</i>
-</h4>
-                <p>this edition of Savoring the Score features six romantic pieces paired with six interactive dishes. The prorgam and menu trace love in all its forms, from grief and passion, romance and ambition, to transformation and farewell. Each pairing embodies a chapter of love, unfolding as a journey through the chambers of the heart. Together, the program embraces imperfection, complexity, and transience, asking us to savor love not as perfection, but as a journey, tender, flawed, bittersweet, and luminous.</p>
-
-            <div class="photo-container">
-                    <img src="EVENTBRITE.png" alt = "savoring the score" loading="lazy"
-  decoding="async">
-                 <img src="stage and tables.jpg" alt = "savoring the score" loading="lazy"
-  decoding="async">
-                </div>    
-                <p>More than just a tasting menu, the experience is interactive: guests are invited to engage with their food, add finishing touches, and quite literally shape their own journey. Through these moments of play and reflection, Savoring the Score invites us to savor love not as a fixed ideal, but as something lived, felt in layers, held in tension, and ultimately, shared.</p>
-              <div class="photo-container">
-                    <img src="DSC00532.jpg" alt = "savoring the score" loading="lazy"
-  decoding="async">
-                 <img src="DSC00533.jpg" alt = "savoring the score" loading="lazy"
-  decoding="async">
-                </div>   
-                <a href="https://www.eventbrite.com/e/savoring-the-score-music-meets-food-through-sensory-storytelling-tickets-1972161735841?aff=oddtdtcreator"_blank" class="eventbrite-button">
-  Get Tickets → 
-</a>
-                  <embed src="STS booklet 2 (5).pdf" width="100%" height="600px" type="application/pdf">
+<div class="wrap sec">
+<div class="narrow center" style="text-align:center">
+<p class="eyebrow">A love letter to all the senses</p>
+<h2>Where fine dining meets the concert hall</h2>
+<p style="color:var(--muted)">Herban Omnivore reimagines traditional art forms as community-driven, multi-sensory experiences that invite conversation and quiet introspection, made by Phoebe Wu for a generation that seeks meaning beyond performance and prestige.</p>
+</div></div>
+<hr class="rule">
+<div class="wrap sec"><div class="cols">
+<div class="col"><p class="eyebrow">Philosophy</p><h3>Seasonal &amp; zero-waste</h3><p>Local produce, thoughtful sourcing, every scrap put to use, in service of a more resilient food system.</p></div>
+<div class="col"><p class="eyebrow">Every event</p><h3>A handmade zine</h3><p>Stories, memories and drawings behind each dish: a quiet companion that invites you to slow down.</p></div>
+<div class="col"><p class="eyebrow">Featured</p><h3>Savoring the Score</h3><p>A live recital paired with a seasonal tasting menu. <a href="#savoring">Discover →</a></p></div>
+</div></div>
 </section>
-<!-- Provide a download link -->
-<a href="STS booklet 2 (5).pdf" download>Download Program Booklet as PDF</a>
 
-                <h3>Savoring the Score - Pilot Event</h3>
-                <p><i>***Special thanks to the <a href="https://www.womensfacultyclub.com/" target="_blank">Women's Faculty Club</a> at UC Berkeley for the making our pilot event come true via the Arts in the Afternoon Program.***</i></p>
-                  <p> Muisc x Food. Traditionally, classical concert halls have long been spaces of quiet etiquette and reverent listenimg. Meanwhile, food traditionally occupies spaces like restaurants and markets—areas often filled with ambient sounds, but not typically designed for intentional listening. At Savoring the Score, we blur these boundaries by creating an immersive environment where the music and food are experienced as interwoven parts of a holistic sensory journey.
-.</p> 
-               <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); margin: 20px 0;">
-  <iframe 
-    src="https://www.youtube.com/embed/R3O3T9B-B_w" 
-    frameborder="0" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
-  </iframe>
+<section class="view" id="savoring">
+<div class="pagehead"><p class="eyebrow">Recital × Tasting menu</p><h1>Savoring the Score</h1><p>An immersive, multisensory and interactive evening of music, food and story.</p></div>
+<div class="wrap" style="padding-bottom:60px">
+<div class="card"><p class="eyebrow">Latest edition · December 12, 2025</p><h3>Love, in six movements</h3>
+<p>Six romantic pieces, six interactive dishes. The program traces love through grief, passion, ambition, transformation and farewell, embracing imperfection and transience. Guests add finishing touches and shape their own journey.</p>
+<a class="btn" style="margin-left:0" href="https://www.eventbrite.com/e/savoring-the-score-music-meets-food-through-sensory-storytelling-tickets-1972161735841?aff=oddtdtcreator">Tickets</a><a class="btn" href="https://herbanomnivore.com/STS booklet 2 (5).pdf">Program booklet (PDF)</a></div>
+<div class="card"><p class="eyebrow">The pilot</p><h3>Seasonality &amp; transformation</h3>
+<p>Concert halls ask for quiet, reverent listening; restaurants hum with ambient sound. Savoring the Score blurs the line. With pianist Vanness Yu, Phoebe performed six violin &amp; piano pieces with guided commentary, each paired with an original dish that turns musical ideas into flavor and texture. Made possible by the Women’s Faculty Club at UC Berkeley’s Arts in the Afternoon program.</p>
+<div class="video" id="vid"><button class="btn" id="play" style="color:#f1f6f1">▶ Watch the pilot</button></div>
+<p style="margin-top:14px"><a class="btn" style="margin-left:0" href="https://herbanomnivore.com/Copy of Program Notes.pdf">Program notes &amp; menu (PDF)</a></p></div>
+</div></section>
+
+<section class="view" id="events">
+<div class="pagehead"><p class="eyebrow">Archive</p><h1>Past events</h1></div>
+<div class="wrap" style="padding-bottom:60px">
+<div class="card"><p class="eyebrow">Fall/Winter 2024</p><h3>Echoes at the Crossroads</h3><p>An interactive menu about college, identity and growth. Make a wish on a fermented soy butter candle, spray “essences of home” onto an egg in a nest, and crack your “fear powder” golden bridge.</p><a href="https://herbanomnivore.com/Wedding (1).pdf">Menu (PDF)</a></div>
+<div class="card"><p class="eyebrow">Spring 2024</p><h3>Night Market × Dining Table</h3><p>A fully plant-based tour of Taiwanese street food and banquet flavors, with from-scratch vegan shacha, oyster sauce, XO and dobanjiang, and local Californian produce.</p><a href="https://herbanomnivore.com/Sea Salt Caramel.pdf">Zine (PDF)</a></div>
+<div class="card"><p class="eyebrow">Winter 2023</p><h3>Contemplate</h3><p>A gallery of winter Californian produce, moving from the natural to the material to the spiritual, with a zine on food ethics and what “sustainable” really means.</p><a href="https://herbanomnivore.com/Contemplate.pdf">Zine (PDF)</a></div>
+<div class="card"><p class="eyebrow">Summer 2023</p><h3>Soil × Ocean</h3><p>A 10-course menu seen through Phoebe’s hometown of Taipei. A whole chicken and every vegetable scrap were reinvented across dishes, and each guest received a hand-drawn mini zine.</p></div>
+</div></section>
+
+<section class="view" id="gallery">
+<div class="pagehead"><p class="eyebrow">Swipe →</p><h1>Gallery</h1><p>A few of the dishes that have crossed the table.</p></div>
+<div class="wrap" style="padding-bottom:60px;overflow:hidden">
+<!-- Swap each .tile for <div class="tile" style="background-image:url(photo.jpg)"> with a compressed photo -->
+<div class="gallery">
+<div class="tile">Deviled tea egg in a noodle nest, for nostalgia</div>
+<div class="tile">Sesame panna cotta with saffron caramel</div>
+<div class="tile">Textures of onions, paired with Wieniawski</div>
+<div class="tile">Rum &amp; chair tiramisu, rose cardamom, candied lemon</div>
+<div class="tile">Buddha’s Rest: vegan Buddha jumps over the wall</div>
+<div class="tile">Seasonal plant-based amuse-bouche</div>
 </div>
+<p class="hint" style="text-align:center">Photos coming soon</p>
+</div></section>
 
-<p>The programming and menu design reflect our dedication to sensory storytelling. Together with pianist Vanness Yu, we performed six violin & piano pieces alongside guided commentary. each piece is paired with an original dish that translates musical elements into flavors, textures, and sensory narratives. These pairings are crafted to evoke specific memories, emotions, and sensory impressions, guiding the audience through a cohesive arc of storytelling.
-                <div class="photo-container">
-                    <img src="violin.jpeg" alt = "violin recital paired with tasting menu" loading="lazy"
-  decoding="async">
-                    <img src="IMG_7924.jpeg"alt = "tasting recital" loading="lazy"
-  decoding="async">
-                </div>
-                   <p>The pilot event was themed upon seasonality and transformation. Just as the seasons shape our world, changes define our journeys. Whether you are a college student navigating identity and aspirations or someone in any stage of life facing conflict and yearning, this evening is meant to inspire introspection—a moment to pause, listen, taste, and engage in a conversation with your senses and intuition. </p>
+<section class="view" id="about">
+<div class="pagehead"><p class="eyebrow">The creator</p><h1>Phoebe Wu</h1><p>Violinist, cook and zine-maker, studying Economics and Music with a minor in Food Systems at UC Berkeley.</p></div>
+<div class="wrap narrow" style="padding-bottom:60px">
+<p>Phoebe was concertmaster of the California Orchestra Institute (2024) and plays first violin in the UC Berkeley Symphony. She won the university’s concerto competition and performed the Butterfly Lovers Concerto in February 2025, and has taken top prizes at competitions in Charleston and Vienna.</p>
+<p>Her training began in Taipei, where she debuted as a soloist with the Taipei Philharmonic Youth Ensemble and gave three charity recitals at Taiwan’s National Recital Hall. In 2021 she co-founded Saplings of Music, which raised over 500,000 NTD and collected 45 instruments for free music education for children in Taipei.</p>
+<p>Herban Omnivore, launched in 2023, grew from that belief in music as a bridge between people, bringing together her Taiwanese roots, her artistic training and her interest in sustainable food systems.</p>
+</div></section>
 
-               
-                <h3>Swipe for mini photo gallery!</h3>
-            <div class="swiper-container">
-  <div class="swiper-wrapper">
-    <div class="swiper-slide">
-      <img src="IMG_7942.jpeg" alt="Photo 1">
-    </div>
-    <div class="swiper-slide">
-      <img src="IMG_7947.jpeg" alt="textures of onions paired with Wieniawski's variations on an original theme">
-    </div>
-    <div class="swiper-slide">
-      <img src="IMG_7949.jpeg" alt="deviled tea egg in noodle nest symbolizing nostalgia">
-    </div>
-      <div class="swiper-slide">
-      <img src="IMG_7950.jpeg" alt="rum and chair tiramisu with rose cardamom and candied lemon">
-    </div>
-  </div>
-        </div>
-           
-            <embed src="Copy of Program Notes.pdf" width="100%" height="600px" type="application/pdf">
-</section>
-<!-- Provide a download link -->
-<a href="Copy of Program Notes.pdf" download>Download Program Notes & Menu as PDF</a>
-
-
-
-         <!-- Event Gallery Section -->
-        <section id="events" data-aos="fade-left" data-aos-delay="200" data-aos-duration="1000">
-<h2>Event Gallery</h2>
-         <section id="event2">  
-  <div class="menu-item">
-    <h3>Fall/Winter 2024 - Echoes at the Crossroads</h3>
-    <p>This interactive menu was designed to take you on a reflective journey of personal emotions and memories regarding your college experience. You will get to think about, play with, and "choose" what you eat. For your timeless birthday of constant transformation, you make a silent wish to a fermented soy butter candle, smothering warm comfort onto layers of crispy aspirations. For a dish that represents homesickness, you get to spray different "essences of home" (mom's cooking, friend's laughter, home bed, etc.) onto your egg in a nest. As a sweet note of farewell, you sprinkle "fear powder" onto your golden bridge, enjoy your sweet treat while "cracking" and devouring your fears. Curated right in front of a cozy open kitchen, this menu invites you to digest the bittersweet flavors of growth, identity, belonging, and transformation.</p>
-
-    <div class="photo-container">
-      <img src="IMG_1697.jpeg" alt="c" loading="lazy"
-  decoding="async">
-      <img src="IMG_1706.jpeg" alt="e" loading="lazy"
-  decoding="async">
-    </div>
-    <div class="photo-container">
-      <img src="IMG_1439.jpeg" alt="r" loading="lazy"
-  decoding="async">
-      <img src="IMG_1703.png" alt="d" loading="lazy"
-  decoding="async">
-    </div>
-
-    <embed src="Wedding (1).pdf" width="100%" height="600px" type="application/pdf">
-    <a href="Wedding (1).pdf" download>Download Menu as PDF</a>
-  </div>
-</section>
-
-            <section id="event3">
-            </div>
-            <div class="menu-item">
-                <h3>2024 Spring - Night Market x Dining Table </h3>
-                <p>Night Market x Dining Table featured a fully plant-based menu capturing the whimsical marriage of bold street food flavors and humble gastronomical traditions in Taiwan. The menu reconciles traditions with new experiences, spotlighting nostalgic Taiwanese flavors--from street food to banquet delights--with an emphasis on local Californian seasonal produce. Vegan versions of traditional condiments (shacha, oyster sauce, XO sauce, dobanjiang, etc.) were made from scratch. Techniques like fermentation and ingredients like soy were spotlighted as an origin of discourses regarding how culture plays a role in what constitutes as sustainable cuisine.</p>
-                <div class="photo-container">
-                    <img src="buddha.png" alt="Bhudda's Rest, vegan Buddha jumps over the wall" loading="lazy"
-  decoding="async">
-                    <img src="amusetaiw.png" alt = "vegan shacha" loading="lazy"
-  decoding="async">
-                </div>
-            </div>
-            <p>View the full menu and zine!</p>
-           
-            <embed src="Sea Salt Caramel.pdf" width="100%" height="600px" type="application/pdf">
-
-<!-- Provide a download link -->
-<a href="Sea Salt Caramel.pdf" download>Download Zine as PDF</a>
-                
-    <!-- Swiper JS -->
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-
-    <!-- Initialize Swiper -->
-    <script>
-        const swiper = new Swiper('.swiper-container', {
-            loop: true,
-            pagination: {
-                el: '.swiper-pagination',
-                clickable: true,
-            },
-            navigation: {
-                nextEl: '.swiper-button-next',
-                prevEl: '.swiper-button-prev',
-            },
-        });
-    </script>
-            </div>
-                </section>
-            <section id="event4">
-            <div class="menu-item">
-                <h3>Winter 2023 - Contemplate</h3>
-                <p>"Contemplate" featured a gallery of winter Californian produce through a plant-forward approach. The menu was crafted in a way that encourages guests to engage in contemplation from the natural, material, then spiritual realm. The zine features food systems related artwork along with a perspective piece about the conundrum between individual, food ethics, cultural pillars, and normative definitions of sustainble food choices.</p>
-                <div class="photo-container">
-                    <img src="contemp amuse.png" alt = "amuse bouche">
-                    <img src="contemp amuuuuse.png"  alt = "amuse">
-                </div>
-            </div>
-                </section>
-            
-<embed src="Contemplate.pdf" width="100%" height="600px" type="application/pdf">
-
-<!-- Provide a download link -->
-<a href="Contemplate.pdf" download>Download Zine as PDF</a>
-                
-
-    </script>
-            <section id="event5">
-            </div>
-            <div class="menu-item">
-                <h3>Summer 2023 - Soil x Ocean </h3>
-                <p>This 10-course menu was crafted through the lens of my hometown: Taipei. An array of farm fresh local summer produce hand-selected from traditional farmers' in Taiwan married with housemade traditional Taiwanese condimets and ferments, all presented through a global culinary narrative. Zero-waste fine dining was emphasized, in which all parts of one whole chicken and all vegetable scraps were utilized and reinvented into different dishes. Each guest was given a handrawn mini zine that highlights Taiwanese local produce and introduces the though process and stories bind each dish. 
-                </p>
-                <div class="photo-container">
-                    <img src="greenbeans.png" alt = "green beans">
-                    <img src="rice pudding.png"alt = "amuse">
-                </div>
-                <div class="photo-container">
-                    <img src="chicken.png" alt = "chicken">
-                    <img src="egg.png"alt = "hotspring egg">
-                </div>
-            </div>
-         </section>   
- 
-            <!-- Meet the Creator -->
-        <section id="meet" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
-            <h2>Meet the Creator</h2>
-            <p>Phoebe Wu is a rising senior at UC Berkeley, double majoring in Economics and Music with a minor in Food Systems. A passionate performer, she served as concertmaster of the California Orchestra Institute in 2024, and is currently a first violinist in the UC Berkeley Symphony Orchestra . In February 2025, she performed the Butterfly Lovers Concerto with the orchestra upon winning the concerto competition. Her recent honors include the Roselyn Schneider Eisner Prize for artistic excellence and the Bernece Lyon Prize for creative innovation.</p>
-
-            <p>Phoebe’s classical training began in Taipei, where she was principal second violinist of the Taipei Philharmonic Youth Ensemble. In 2016, she made her soloist debut with the group and later held three solo charity recitals at Taiwan’s National Recital Hall (2018, 2021, 2024), donating proceeds to Angel’s Heart Family Social Welfare Foundation. Her recent awards include 1st prize in the Charleston International Music Competition (2024), 1st prize at the International Schubert Competition Vienna (2025), and 2nd prize at the International Mozart Competition Vienna (2025).</p>
-
-            <div class="photo-container">
-                    <img src="squatting violin.jpeg" alt = "Phoebe Wu violin" loading="lazy"
-  decoding="async">
-                    <img src="standing leather.jpeg"alt = "Phoebe Wu playing the violin" loading="lazy"
-  decoding="async">
-                </div>   
-
-            <p>Her musical path, however, has always been deeply entwined with a love for storytelling, community, and cultural exploration. In 2021, she performed alongside Ray Chen and Taiwan’s National Symphony Orchestra to bring classical music to indigenous communities. That same year, she co-founded Saplings of Music, a charity initiative that raised over 500,000 NTD and collected 45 instruments to provide free music education to underserved children in Taipei.</p>
-
-            <p>This belief in music as a bridge between people, cultures, and ideas would later evolve into Herban Omnivore—a creative platform Phoebe launched in 2023 that blends food, music, and storytelling into immersive, sensory experiences. Drawing on her Taiwanese roots, artistic training, and interest in sustainable food systems, she designs events that explore the emotional and cultural power of flavor and sound.</p>
-   <div class="photo-container">
-                    <img src="smileycook.jpeg" alt = "Phoebe Wu cooking" loading="lazy"
-  decoding="async">
-                    <img src="maskedcook.jpeg"alt = "Phoeb Wu private chef" loading="lazy"
-  decoding="async">
-                </div>   
-
-            <p>Her recent project, Savoring the Score, is a multi-course recital-tasting that pairs uniquely-crafted dishes with live violin and piano works. Each course mirrors or contrasts a musical piece, inviting audiences to reflect, feel, and engage across senses. The experience is accompanied by an original zine that weaves together prose, sketches, and musings on seasonality, transformation, and memory. Today, Phoebe continues to explore how creative expression can nourish reflection and connection. </p>
-            
-
-        <!-- Contact Section -->
-      <section id="inquiries" data-aos="zoom-in">
-            <h2>Private Events & Inquiry</h2>
-<p>Want to collaborate or inquire about potnetial events? Feel free to reach out below; We'd love to co-create something unqiue together :)</p>
-
-          <div class="catering-card">
-    <h3>🎻 Custom Experiential Events</h3>
-        <p><i>Whether it is a salon-style gallery featuring a curated recital and light refreshments, or a full immersive dinner recital intertwined with thematic storytelling and interactive dining, we'd love to share our vision with you and co-create something meaningful and unforgettable!</i></p>
-  
-  </div>
+<section class="view" id="contact">
+<div class="pagehead"><p class="eyebrow">Private events &amp; inquiries</p><h1>Create something together</h1></div>
+<div class="wrap" style="padding-bottom:60px"><div class="cols">
+<div class="col"><h3>Custom experiential events</h3><p>A salon-style gallery with a recital and light bites, or a full immersive dinner recital with interactive dining.</p></div>
+<div class="col"><h3>Seasonal rooftop banquet</h3><p>Family-style dinner or brunch on a rooftop patio in Southside Berkeley.</p></div>
+<div class="col"><h3>Private on-site chef</h3><p>Phoebe comes to your home or venue and cooks a custom dinner party.</p></div>
 </div>
-<div class="catering-grid">
-  <div class="catering-card">
-    <h3>🥂 Seasonal Banquet on the Rooftop</h3>
-    <p><i>A casual dinner or brunch party served family-style on a rooftop patio in Southside Berkeley.</i></p>
-  </div>
-    
-  <div class="catering-card">
-    <h3>🍳 Private On-Site Chef Experience</h3>
-    <p>I come to your home or venue and prepare a custom meal/dinner party onsite!</p>
-  
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdR2SMCtd5WMq96PsHebyLH0RtlCpzciMO2eD8MzW-iuyqZtw/viewform?usp=sf_link" target="_blank" class="contact-link">Let's Connect</a>
-        </section>
-           
-            <div class="social-media">
-                <p>Follow us:</p>
-                <a href="https://www.instagram.com/herban.omnivore/" target="_blank">Instagram</a>
-                 <a href="https://www.instagram.com/herban.omnivore/" target="_blank" class="instagram-button" aria-label="Instagram">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30">
-                <path d="M15 3c3.28 0 3.692.012 4.988.072 1.275.058 2.148.254 2.652.415.644.2 1.115.435 1.612.932.497.497.733.968.932 1.612.161.504.357 1.377.415 2.652.06 1.296.072 1.708.072 4.988s-.012 3.692-.072 4.988c-.058 1.275-.254 2.148-.415 2.652-.2.644-.435 1.115-.932 1.612-.497.497-.968.733-1.612.932-.504.161-1.377.357-2.652.415-1.296.06-1.708.072-4.988.072s-3.692-.012-4.988-.072c-1.275-.058-2.148-.254-2.652-.415-.644-.2-1.115-.435-1.612-.932-.497-.497-.733-.968-.932-1.612-.161-.504-.357-1.377-.415-2.652-.06-1.296-.072-1.708-.072-4.988s.012-3.692.072-4.988c.058-1.275.254-2.148.415-2.652.2-.644.435-1.115.932-1.612.497-.497.968-.733 1.612-.932.504-.161 1.377-.357 2.652-.415C11.308 3.012 11.72 3 15 3m0-3C11.676 0 11.241.014 9.936.073c-1.304.059-2.204.272-3.002.538-.852.281-1.575.646-2.28 1.351C3.39 3.118 3.025 3.841 2.744 4.693c-.266.798-.479 1.698-.538 3.002C2.014 8.759 2 9.193 2 12.5v5c0 3.307.014 3.741.073 5.05.059 1.304.272 2.204.538 3.002.281.852.646 1.575 1.351 2.28.704.705 1.428 1.07 2.28 1.351.798.266 1.698.479 3.002.538C11.241 29.986 11.676 30 15 30s3.759-.014 5.064-.073c1.304-.059 2.204-.272 3.002-.538.852-.281 1.575-.646 2.28-1.351.705-.705 1.07-1.428 1.351-2.28.266-.798.479-1.698.538-3.002.059-1.309.073-1.743.073-5.05v-5c0-3.307-.014-3.741-.073-5.05-.059-1.304-.272-2.204-.538-3.002-.281-.852-.646-1.575-1.351-2.28C22.675 2.646 21.952 2.281 21.1 2c-.798-.266-1.698-.479-3.002-.538C18.759.014 18.324 0 15 0zm0 7.5c-4.142 0-7.5 3.358-7.5 7.5s3.358 7.5 7.5 7.5 7.5-3.358 7.5-7.5-3.358-7.5-7.5-7.5zm0 12c-2.485 0-4.5-2.015-4.5-4.5S12.515 10.5 15 10.5s4.5 2.015 4.5 4.5-2.015 4.5-4.5 4.5zm7.5-12.75a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/>
-            </svg>
-            </div>
-            <div class="location">
-                <p><strong>Location:</strong> Berkeley, California</p>
-            </div>
-        </section>
-    </main>
+<p style="text-align:center;margin-top:40px"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdR2SMCtd5WMq96PsHebyLH0RtlCpzciMO2eD8MzW-iuyqZtw/viewform?usp=sf_link">Let’s connect</a><a class="btn" href="https://www.instagram.com/herban.omnivore/">Instagram</a></p></div>
+</section>
 
-    <footer>
-        <p>&copy; 2025 Phoebe Wu (Herban Omnivore). All rights reserved. | Berkeley, California</p>
-    </footer>
- 
-    <script>
-      const hamburger = document.getElementById("hamburger");
-      const navMenu = document.getElementById("nav-menu");
+<div class="signup">
+<p class="eyebrow" style="color:#a9d6b7">The guest list</p>
+<h2 style="margin-top:8px">Be first to hear about the next evening</h2>
+<p>New dates, menus and zines, sent rarely.</p>
+<form id="sf"><input type="email" id="em" placeholder="your email" required aria-label="Email address"><button class="btn" type="submit">Join</button></form>
+<div id="msg" role="status"></div>
+</div>
+<footer>© 2025 Phoebe Wu (Herban Omnivore) · Berkeley, California</footer>
 
-      hamburger.addEventListener("click", function () {
-        navMenu.classList.toggle("show");
-        this.textContent = navMenu.classList.contains("show") ? "✖" : "☰";
-      });
-
-      document.querySelectorAll("#nav-menu a").forEach(link => {
-        link.addEventListener("click", () => {
-          navMenu.classList.remove("show");
-          hamburger.textContent = "☰";
-        });
-      });
-    </script>
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 <script>
-  AOS.init({ duration: 800, once: true });
+(function(){
+var ids=["home","savoring","events","gallery","about","contact"];
+function go(){
+var h=(location.hash||"#home").slice(1);if(ids.indexOf(h)<0)h="home";
+ids.forEach(function(i){document.getElementById(i).classList.toggle("on",i===h)});
+document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",go);go();
+
+document.getElementById("play").onclick=function(){
+var v=document.getElementById("vid");
+v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/R3O3T9B-B_w?autoplay=1" title="Savoring the Score pilot" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+};
+
+/* Paste your Mailchimp / Buttondown / Formspree URL here to collect emails. */
+var ENDPOINT="";
+var FALLBACK="https://docs.google.com/forms/d/e/1FAIpQLSdR2SMCtd5WMq96PsHebyLH0RtlCpzciMO2eD8MzW-iuyqZtw/viewform?usp=sf_link";
+document.getElementById("sf").addEventListener("submit",function(e){
+e.preventDefault();
+var m=document.getElementById("msg"),em=document.getElementById("em").value;
+if(!ENDPOINT){m.textContent="Opening the inquiry form so we can add you…";window.open(FALLBACK,"_blank","noopener");return}
+fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"email="+encodeURIComponent(em)})
+.then(function(){m.textContent="You’re on the list. Thank you.";e.target.reset()})
+.catch(function(){m.textContent="Something went wrong. Please try again."});
+});
+})();
 </script>
 </body>
 </html>
-
-
