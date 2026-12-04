@@ -103,14 +103,14 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 <div class="wrap sec">
 <div class="narrow center" style="text-align:center">
 <p class="eyebrow">fine-dining re-imagined...</p>
-<h2>Refined Yet Accessible & Intimate</h2>
-<p style="color:var(--muted)">Herban Omnivore reimagines art forms often associated with reverance--like fine-dining and classical music--as community-driven, multi-sensory immersive experiences that invite conversation and quiet introspection. Made by violinist & chef Phoebe Wu for a generation that seeks connection and meaning beyond performance and prestige.</p>
+<h2>Refined Yet Accessible &amp; Intimate</h2>
+<p style="color:var(--muted)">Herban Omnivore reimagines art forms often associated with reverence--like fine-dining and classical music--as community-driven, multi-sensory immersive experiences that invite conversation and quiet introspection. Made by violinist &amp; chef Phoebe Wu for a generation that seeks connection and meaning beyond performance and prestige.</p>
 </div></div>
 <hr class="rule">
 <div class="wrap sec"><div class="cols">
-<div class="col"><p class="eyebrow">Philosophy</p><h3>Eco & Health-Conscoius</h3><p>Local produce, plant-centric, thoughtful sourcing, our small effort towards a more resilient food system.</p></div>
-<div class="col"><p class="eyebrow">Media</p><h3>Art & Stories</h3><p>Every event is accompanied by a booklet or zine we design fresh every time! From stories, memories and drawings behind each creation, to original short articles about what is going on in our food system.</p></div>
-<div class="col"><p class="eyebrow">Spotlight Event</p><h3>Savoring the Score</h3><p>Food x Music. A live recital with a special tasting menu.<a href="#savoring">Discover →</a></p></div>
+<div class="col"><p class="eyebrow">Philosophy</p><h3>Eco &amp; Health-Conscious</h3><p>Local produce, plant-centric, thoughtful sourcing, our small effort towards a more resilient food system.</p></div>
+<div class="col"><p class="eyebrow">Media</p><h3>Art &amp; Stories</h3><p>Every event is accompanied by a booklet or zine we design fresh every time! From stories, memories and drawings behind each creation, to original short articles about what is going on in our food system.</p></div>
+<div class="col"><p class="eyebrow">Spotlight Event</p><h3>Savoring the Score</h3><p>Food x Music. A live recital with a special tasting menu. <a href="#savoring">Discover →</a></p></div>
 </div></div>
 </section>
 
@@ -151,8 +151,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 <section class="view" id="about">
 <div class="pagehead"><p class="eyebrow">The creator</p><h1>Phoebe Wu</h1><p>Violinist, cook and zine-maker, studying Economics and Music with a minor in Food Systems at UC Berkeley.</p></div>
 <div class="wrap narrow" style="padding-bottom:60px">
-<p>Phoebe Wu is a violinist, chef, and entrepreneur from Taipei, Taiwan. She graduated from UC Berkeley with degrees in Economics and Music with a minor in Food Systems in 2026. Phoebe was a winner of the UC Berkeley Concerto Compeition and a guest speaker at the Berkeley Food Graudate Council.</p>
-<p>Her training began in Taipei, where she debuted as a soloist with the Taipei Philharmonic Youth Ensemble and performed frequently at Taiwan’s National Recital Hall. In 2021 she co-founded Saplings of Music, a Taipei-based charity initiative dedicated to providing for free music education for children in low-income families.</p>
+<p>Phoebe Wu is a violinist, chef, and entrepreneur from Taipei, Taiwan. She graduated from UC Berkeley with degrees in Economics and Music with a minor in Food Systems in 2026. Phoebe was a winner of the UC Berkeley Concerto Competition and a guest speaker at the Berkeley Food Graduate Council.</p>
+<p>Her training began in Taipei, where she debuted as a soloist with the Taipei Philharmonic Youth Ensemble and performed frequently at Taiwan’s National Recital Hall. In 2021 she co-founded Saplings of Music, a Taipei-based charity initiative dedicated to providing free music education for children in low-income families.</p>
 <p>Herban Omnivore, launched in 2023, grew from that belief in music as a bridge between people, bringing together her Taiwanese roots, her artistic training and her interest in sustainable food systems.</p>
 </div></section>
 
@@ -185,15 +185,18 @@ document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",
 window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",go);go();
-
+})();
+</script>
+<script>
+(function(){
 /* Hero photo duo: two frames, each crossfading through the photos in turn */
 var photos=[
 {s:"dish-broth.jpg",a:"Broth being ladled over a tofu-skin parcel topped with shaved radish and scallion",p:"50% 50%"},
 {s:"plating-amuse.jpg",a:"Plating amuse-bouches in martini glasses with tweezers",p:"50% 40%"},
 {s:"knife-herbs.jpg",a:"A chef’s knife mincing fresh greens on a wooden board",p:"42% 60%"},
-{s:"scallop-crudo.jpg",a:"Sliced scallop with radish, salmon roe and edible flowers",p:"50% 50%"}
-{s:"tiramisu.jpg",a:"chai and rum dipped lady fingers with rose cardamom mascarpone and candied lemons",p:"50% 50%"}
-{s:"egg-black-bowl.jpg",a:"onsen inspired dish, squid ink cauliflower puree with black salt, cured egg yolk and fried ginger",p:"50% 50%"}
+{s:"scallop-crudo.jpg",a:"Sliced scallop with radish, salmon roe and edible flowers",p:"50% 50%"},
+{s:"tiramisu.jpg",a:"chai and rum dipped lady fingers with rose cardamom mascarpone and candied lemons",p:"50% 50%"},
+{s:"egg-black-bowl.jpg",a:"onsen inspired dish, squid ink cauliflower puree with black salt, cured egg yolk and fried ginger",p:"50% 50%"},
 {s:"amuse-trio.jpg",a:"caramelized onion custard with chorizo, liver mousse filled carrot with chestnuts, squid ink mousse with crispy rice",p:"50% 50%"}
 ];
 var frames=document.querySelectorAll("#duo .frame"),cur=[0,1];
@@ -218,7 +221,10 @@ var turn=0;
 setInterval(function(){advance(turn);turn=1-turn},2800);
 }
 }
-
+})();
+</script>
+<script>
+(function(){
 document.getElementById("play").onclick=function(){
 var v=document.getElementById("vid");
 v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/R3O3T9B-B_w?autoplay=1" title="Savoring the Score pilot" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
