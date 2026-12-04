@@ -68,6 +68,14 @@ p{margin:0 0 1em}
 .tile:nth-child(4){--g:radial-gradient(circle at 60% 40%,#87b79a,#183d2a)}
 .tile:nth-child(5){--g:radial-gradient(circle at 25% 60%,#3b7a55,#0b2217)}
 .tile:nth-child(6){--g:radial-gradient(circle at 75% 70%,#5e9a76,#10291b)}
+.photo{margin:0 auto 40px;padding:0 24px}
+.photo img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.photo.portrait{max-width:460px}
+.photo.wide{max-width:800px}
+.about{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:48px;align-items:start;padding-bottom:70px}
+.about .photo{max-width:none;margin:0;padding:0}
+.about .narrow{max-width:none}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:28px}.about .photo{max-width:420px;margin:0 auto}}
 .hint{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
 .video{aspect-ratio:16/9;background:radial-gradient(circle at 50% 50%,#1f5a3b,#08170f);display:flex;align-items:center;justify-content:center;position:relative;border:1px solid var(--line)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -94,7 +102,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 <p class="eyebrow">Food &amp; music</p>
 <h1>A Love Letter to Your Senses — by Phoebe Wu</h1>
 <p>Immersive dining experience with Taiwanese roots. Mostly local plants. Always seasonal.</p>
-</a><a class="btn" style="color:#f1f6f1" href="#savoring">Featured Experience</a>
+<a class="btn" style="color:#f1f6f1" href="#savoring">Featured Experience</a>
 <div class="duo" id="duo" aria-label="Photos from Herban Omnivore events">
 <div class="frame" data-offset="0"></div>
 <div class="frame" data-offset="1"></div>
@@ -117,7 +125,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 <section class="view" id="savoring">
 <div class="pagehead"><p class="eyebrow">Recital × Tasting menu</p><h1>Savoring the Score</h1><p>An immersive, multisensory and interactive evening of music, food and story.</p></div>
 <div class="wrap" style="padding-bottom:60px">
-  <img src="EVENTBRITE.png" alt="Savoring the Score: Live Recital Meets Tasting Menu" loading="lazy" width="1100" height="733">
+<div class="photo wide"><img src="eventbrite.jpg" alt="Savoring the Score: Live Recital Meets Tasting Menu" loading="lazy" width="1200" height="675"></div>
 <div class="card"><p class="eyebrow">Latest edition · December 12, 2025</p><h3>Love, in six movements</h3>
 <p>Six romantic pieces, six interactive dishes. The program traces love through grief, passion, ambition, transformation and farewell, embracing imperfection and transience. Guests add finishing touches and shape their own journey.</p>
 <a class="btn" style="margin-left:0" href="https://www.eventbrite.com/e/savoring-the-score-music-meets-food-through-sensory-storytelling-tickets-1972161735841?aff=oddtdtcreator">Tickets</a><a class="btn" href="https://herbanomnivore.com/STS booklet 2 (5).pdf">Program booklet (PDF)</a></div>
@@ -151,12 +159,13 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 
 <section class="view" id="about">
 <div class="pagehead"><p class="eyebrow">The creator</p><h1>Phoebe Wu</h1></div>
-  <img src="squatting-violin.jpeg" alt="Phoebe Wu with her violin" loading="lazy" width="1100" height="733">
-<div class="wrap narrow" style="padding-bottom:60px">
+<div class="wrap about">
+<div class="photo portrait"><img src="phoebe-violin.jpg" alt="Phoebe Wu with her violin" loading="lazy" width="900" height="1349"></div>
+<div class="narrow">
 <p>Phoebe Wu is a violinist, chef, and entrepreneur from Taipei, Taiwan. She graduated from UC Berkeley with degrees in Economics and Music with a minor in Food Systems in 2026. Phoebe was a winner of the UC Berkeley Concerto Competition and a guest speaker at the Berkeley Food Graduate Council.</p>
 <p>Her training began in Taipei, where she debuted as a soloist with the Taipei Philharmonic Youth Ensemble and performed frequently at Taiwan’s National Recital Hall. In 2021 she co-founded Saplings of Music, a Taipei-based charity initiative dedicated to providing free music education for children in low-income families.</p>
 <p>Herban Omnivore, launched in 2023, grew from that belief in music as a bridge between people, bringing together her Taiwanese roots, her artistic training and her interest in sustainable food systems.</p>
-</div></section>
+</div></div></section>
 
 <section class="view" id="contact">
 <div class="pagehead"><p class="eyebrow">Private events &amp; inquiries</p><h1>Create something together</h1></div>
