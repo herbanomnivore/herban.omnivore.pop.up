@@ -176,6 +176,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.12e
 <p>Phoebe Wu is a violinist, chef, and entrepreneur from Taipei, Taiwan. She graduated from UC Berkeley with degrees in Economics and Music with a minor in Food Systems in 2026. Phoebe was a winner of the UC Berkeley Concerto Competition and a guest speaker at the Berkeley Food Graduate Council.</p>
 <p>Her training began in Taipei, where she debuted as a soloist with the Taipei Philharmonic Youth Ensemble and performed frequently at Taiwan’s National Recital Hall. In 2021 she co-founded Saplings of Music, a Taipei-based charity initiative dedicated to providing free music education for children in low-income families.</p>
 <p>Herban Omnivore, launched in 2023, grew from that belief in shared meals as a medium for storytelling, vessel for nourishment and healing, and platform to discuss resillient food systems.</p>
+<div class="video" data-yt="ZpimPxH7Zsc"><button class="btn" style="color:#f1f6f1">▶ Phoebe plays "Romance" by Amy Beach</button></div>
 </div></div></section>
 
 <section class="view" id="contact">
@@ -273,6 +274,12 @@ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-ur
 .catch(function(){m.textContent="Something went wrong. Please try again."});
 });
 })();
+</script>
+  <script>
+document.querySelectorAll(".video[data-yt]").forEach(function(v){
+v.querySelector("button").onclick=function(){
+v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+};});
 </script>
 </body>
 </html>
